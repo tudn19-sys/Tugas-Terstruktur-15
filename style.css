@@ -1,0 +1,167 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  scroll-behavior: smooth;
+}
+
+/* LOADER */
+.loader {
+  position: fixed;
+  width: 100%;
+  height: 100vh;
+  background: #1b4332;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  color: white;
+  animation: hide 2.5s forwards;
+  z-index: 999;
+}
+
+.spinner {
+  width: 40px;
+  height: 40px;
+  border: 5px solid white;
+  border-top: 5px solid #52b788;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  100% { transform: rotate(360deg); }
+}
+
+@keyframes hide {
+  100% { opacity: 0; visibility: hidden; }
+}
+
+/* NAVBAR */
+.navbar {
+  background: #1b4332;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+}
+
+/* HERO */
+.hero {
+  height: 100vh;
+  background: url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee") center/cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-content {
+  background: rgba(0,0,0,0.5);
+  padding: 30px;
+  color: white;
+  text-align: center;
+  border-radius: 15px;
+}
+
+.glow {
+  font-size: 40px;
+  text-shadow: 0 0 10px #52b788;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px 20px;
+  background: #52b788;
+  color: white;
+  text-decoration: none;
+  border-radius: 20px;
+}
+
+/* SECTION */
+.section {
+  padding: 80px 30px;
+  text-align: center;
+}
+
+.card {
+  max-width: 600px;
+  margin: auto;
+  background: #f4f4f4;
+  padding: 25px;
+  border-radius: 15px;
+}
+
+/* GALLERY */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.gallery-grid img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* CONTACT */
+.contact-grid {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.contact-box {
+  background: #1b4332;
+  color: white;
+  padding: 15px 25px;
+  border-radius: 30px;
+  text-decoration: none;
+}
+
+/* FOOTER */
+footer {
+  background: #1b4332;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+/* SCROLL TOP */
+.scroll-top {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #52b788;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 50%;
+  text-decoration: none;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .navbar ul {
+    flex-direction: column;
+  }
+
+  .glow {
+    font-size: 28px;
+  }
+}
